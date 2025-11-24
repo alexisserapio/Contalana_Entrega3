@@ -1,0 +1,53 @@
+/*WELCOME INTERFACE*/
+"welcome.title" = "Bem-vindo ao Contalana";
+"welcome.subtitle" = "Vamos alcançar todas as metas e objetivos do seu negócio juntos!";
+"welcome.button" = "Vamos lá";
+"welcome.terms" = "Ao continuar, você concorda com os Termos e Condições e a Política de Privacidade do Contalana.";
+"welcome.terms.label" = "Termos e Condições do Contalana";
+"welcome.terms.policy" = "Política de Privacidade";
+"welcome.signin" = "Já tem uma conta?  Entrar";
+"welcome.signin.label" = "Entrar";
+
+/*BROWSER INTERFACE*/
+"browser.retry" = "Sem conexão com a internet, Toque para tentar novamente";
+
+/*INFORMATIVE INTERFACE*/
+"informative.button" = "Continuar";
+"infoPoster.title.one" = "O Contalana ajuda na gestão do meu negócio";
+"infoPoster.description.one" = "Com o Contalana, controle melhor os produtos do seu negócio de forma rápida e intuitiva.";
+"infoPoster.title.two" = "O Contalana torna a gestão financeira simples";
+"infoPoster.description.two" = "Monitore facilmente os lucros e despesas do seu negócio. Além disso, obtenha projeções futuras, tudo em um só lugar.";
+"infoPoster.title.three" = "O Contalana apoia o crescimento do meu negócio";
+"infoPoster.description.three" = "Vamos trabalhar juntos para liberar todo o potencial do seu negócio!";
+
+/*BUSINESS NAME INTERFACE*/
+"bName.title" = "Pronto para levar a gestão do seu negócio a outro nível?";
+"bName.subtitle" = "Com que nome você gostaria que nos referíssemos ao seu negócio?";
+"bName.button" = "Gostei deste";
+"bName.TextField.hint" = "Mercearia \"La esquinita\"";
+"bName.Alert.title" = "Insira um nome válido para o seu negócio";
+"bName.Alert.empty" = "O nome do negócio está vazio";
+"bName.Alert.notValid" = "Use entre 5 e 32 caracteres, incluindo letras, números e os símbolos: . _ $ & /";
+"bName.Alert.button" = "Aceitar";
+
+/*TAB BAR*/
+"item.one" = "Início";
+"item.two" = "Inventário";
+"item.three" = "Gestão";
+"item.four" = "Planejamento";
+
+/*MAIN SCREEN*/
+"mainScene.welcome" = "Bem-vindo %@";
+
+/*INVENTORY SCREEN*/
+"inventoryScene.welcome" = "Inventário de %@";
+"inventoryScene.noProducts" = "Não há produtos no inventário";
+"inventoryScene.addProductButton" = "Adicionar Produto";
+"inventoryScene.addedProduct" = "Produto adicionado com sucesso!";
+"inventoryScene.text" = "Produtos no Inventário: true";
+
+/*MANAGEMENT SCREEN*/
+"managementScene.welcome" = "Gestão de %@";
+
+/*PLANNING SCREEN*/
+"planningScene.welcome" = "Planejamento de %@";

@@ -1,0 +1,53 @@
+/*WELCOME INTERFACE*/
+"welcome.title" = "Welcome to Contalana";
+"welcome.subtitle" = "Let's achieve all your business goals together!";
+"welcome.button" = "Let's do it";
+"welcome.terms" = "By continuing, you agree to Contalana's Terms and Conditions and Privacy Policy.";
+"welcome.terms.label" = "Contalana Terms and Conditions";
+"welcome.terms.policy" = "Privacy Policy";
+"welcome.signin" = "Already have an account?  Sign In";
+"welcome.signin.label" = "Sign In";
+
+/*BROWSER INTERFACE*/
+"browser.retry" = "No internet connection, Tap to retry";
+
+/*INFORMATIVE INTERFACE*/
+"informative.button" = "Continue";
+"infoPoster.title.one" = "Contalana helps manage my business";
+"infoPoster.description.one" = "With Contalana, keep better track of your business products quickly and intuitively.";
+"infoPoster.title.two" = "Contalana makes financial management simple";
+"infoPoster.description.two" = "Easily track your business profits and expenses. Also, get future projections all in one place.";
+"infoPoster.title.three" = "Contalana supports my business growth";
+"infoPoster.description.three" = "Let’s work together to unlock your business’s full potential!";
+
+/*BUSINESS NAME INTERFACE*/
+"bName.title" = "Ready to take your business management to the next level?";
+"bName.subtitle" = "What name would you like us to use for your business?";
+"bName.button" = "I like this one";
+"bName.TextField.hint" = "Grocery Store \"La esquinita\"";
+"bName.Alert.title" = "Enter a valid name for your business";
+"bName.Alert.empty" = "The business name is empty";
+"bName.Alert.notValid" = "Use between 5 and 32 characters, including letters, numbers, and the symbols: . _ $ & /";
+"bName.Alert.button" = "OK";
+
+/*TAB BAR*/
+"item.one" = "Home";
+"item.two" = "Inventory";
+"item.three" = "Management";
+"item.four" = "Planning";
+
+/*MAIN SCREEN*/
+"mainScene.welcome" = "Welcome %@";
+
+/*INVENTORY SCREEN*/
+"inventoryScene.welcome" = "%@'s Inventory";
+"inventoryScene.noProducts" = "No products in inventory";
+"inventoryScene.addProductButton" = "Add Product";
+"inventoryScene.addedProduct" = "Product Added Successfully!";
+"inventoryScene.text" = "Products in Inventory: true";
+
+/*MANAGEMENT SCREEN*/
+"managementScene.welcome" = "%@'s Management";
+
+/*PLANNING SCREEN*/
+"planningScene.welcome" = "%@'s Planning";

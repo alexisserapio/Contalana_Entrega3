@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="fbN-8i-OCh">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Navigation Controller-->
+        <scene sceneID="Utb-Lb-ToC">
+            <objects>
+                <navigationController storyboardIdentifier="welcomeViewController" modalTransitionStyle="flipHorizontal" modalPresentationStyle="fullScreen" navigationBarHidden="YES" id="fbN-8i-OCh" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="Ffv-27-ON8">
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="i3t-PZ-CwF"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="p5M-i9-9Fu" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-688" y="-27"/>
+        </scene>
+        <!--Log In View Controller-->
+        <scene sceneID="lLC-HX-5rN">
+            <objects>
+                <viewController id="fna-Wd-2hw" customClass="logInViewController" customModule="Contalana_Prototipe" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="nsn-JS-a7s">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="ok7-0R-Rmd"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="XY1-ZI-HFb"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="sG4-1y-9AV" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1924.4274809160304" y="-858.45070422535218"/>
+        </scene>
+        <!--Welcome View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController modalTransitionStyle="flipHorizontal" modalPresentationStyle="fullScreen" id="BYZ-38-t0r" customClass="welcomeViewController" customModule="Contalana_Prototipe" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="3Ex-Um-fHO"/>
+                    <connections>
+                        <segue destination="5sU-54-9bJ" kind="show" identifier="welcomeSegue" id="foY-WN-6kx"/>
+                        <segue destination="zNN-ib-lfO" kind="show" identifier="navigatorSegue" id="zYv-y5-vbM"/>
+                        <segue destination="cIq-DR-6rl" kind="show" identifier="logInSegue" id="nP2-1u-Vz2"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="167" y="-14"/>
+        </scene>
+        <!--Informative View Controller-->
+        <scene sceneID="4J9-mR-ZL2">
+            <objects>
+                <viewController modalTransitionStyle="flipHorizontal" modalPresentationStyle="fullScreen" id="5sU-54-9bJ" customClass="informativeViewController" customModule="Contalana_Prototipe" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="5MH-ya-p3Q">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="geu-fT-ksx"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <gestureRecognizers/>
+                        <connections>
+                            <outletCollection property="gestureRecognizers" destination="a32-RB-eVd" appends="YES" id="05o-kf-3ML"/>
+                            <outletCollection property="gestureRecognizers" destination="pUL-nr-HyD" appends="YES" id="Nfa-6h-oiQ"/>
+                        </connections>
+                    </view>
+                    <navigationItem key="navigationItem" id="0Nh-iI-8j7"/>
+                    <connections>
+                        <segue destination="ecO-oe-hvc" kind="show" identifier="informativeSegue" id="SRI-nU-5ZP"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="KRJ-VS-GvN" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <swipeGestureRecognizer direction="right" id="a32-RB-eVd" userLabel="RightSwipe"/>
+                <swipeGestureRecognizer direction="left" id="pUL-nr-HyD" userLabel="LeftSwipe"/>
+            </objects>
+            <point key="canvasLocation" x="967" y="-28"/>
+        </scene>
+        <!--bName View Controller-->
+        <scene sceneID="8sE-oG-MIW">
+            <objects>
+                <viewController modalTransitionStyle="flipHorizontal" modalPresentationStyle="fullScreen" id="ecO-oe-hvc" userLabel="bName View Controller" customClass="bNameViewController" customModule="Contalana_Prototipe" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="BJA-sb-HNH">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="M7c-U2-2lj"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <connections>
+                        <segue destination="7HS-BF-glr" kind="show" identifier="bNameSegue" id="eVJ-bf-XBU"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="GKY-HN-ap1" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1792" y="-28"/>
+        </scene>
+        <!--Sign In View Controller-->
+        <scene sceneID="GFA-P3-DST">
+            <objects>
+                <viewController storyboardIdentifier="signInViewController" id="7HS-BF-glr" customClass="signInViewController" customModule="Contalana_Prototipe" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Ydu-bn-IK1">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="OSC-7k-c5E"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="uCo-tI-N3A"/>
+                    <connections>
+                        <segue destination="beO-O2-03M" kind="show" id="jkM-Ia-GDx"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="5Ej-CO-frJ" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2752" y="-27"/>
+        </scene>
+        <!--form View Controller-->
+        <scene sceneID="oQX-3M-uCI">
+            <objects>
+                <viewController storyboardIdentifier="formViewController" modalTransitionStyle="flipHorizontal" modalPresentationStyle="fullScreen" id="beO-O2-03M" userLabel="form View Controller" customClass="formViewController" customModule="Contalana_Prototipe" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="0Us-Q6-v1P">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="doQ-0F-aqw"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="81M-Kn-qmF"/>
+                    <connections>
+                        <segue destination="mbh-Dm-bEr" kind="presentation" identifier="formSegue" modalPresentationStyle="fullScreen" modalTransitionStyle="coverVertical" id="iAG-bC-W2h"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="lQF-Mn-Pmp" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3584" y="-14"/>
+        </scene>
+        <!--Inventory-->
+        <scene sceneID="PTr-JC-ySC">
+            <objects>
+                <viewController title="Main" modalPresentationStyle="fullScreen" id="dI9-nS-SNz" userLabel="Inventory" customClass="inventoryViewController" customModule="Contalana_Prototipe" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="li7-T6-N1X">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="dgJ-EM-xKu"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Home" id="lCS-l2-C94"/>
+                    <navigationItem key="navigationItem" id="pKd-CY-AtH"/>
+                    <connections>
+                        <segue destination="dwg-OB-XMm" kind="presentation" identifier="inventorySegue" id="KbJ-Rn-sfC"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="p3U-Dn-NvQ" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="5762.5954198473282" y="-260.56338028169017"/>
+        </scene>
+        <!--Add Product View Controller-->
+        <scene sceneID="FUk-ce-eiN">
+            <objects>
+                <viewController modalPresentationStyle="pageSheet" id="cve-Zj-0w9" customClass="addProductViewController" customModule="Contalana_Prototipe" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Zcm-vo-sJx">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="Pkh-az-SBH"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="5Wk-jy-dr3"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="M7k-WQ-ssK" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="7756.4885496183206" y="-233.09859154929578"/>
+        </scene>
+        <!--Gestión-->
+        <scene sceneID="axO-kM-aNg">
+            <objects>
+                <viewController id="jkB-3f-19W" customClass="managementViewController" customModule="Contalana_Prototipe" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="USQ-LY-oUO">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="KmK-3W-Rui"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" tag="2" title="Gestión" id="yfe-11-J9A"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="4rD-Ax-aEM" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="5721.3740458015263" y="421.83098591549299"/>
+        </scene>
+        <!--Main-->
+        <scene sceneID="Gy4-IB-K03">
+            <objects>
+                <viewController title="Inventario" id="9hL-ea-aRi" userLabel="Main" customClass="mainSceneViewController" customModule="Contalana_Prototipe" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="VBp-zY-FEX">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="e8r-bo-XtA"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" tag="1" title="Inventario" id="wYM-ax-abn"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="HDh-oV-KbD" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="5721.3740458015263" y="-937.32394366197184"/>
+        </scene>
+        <!--Terms View Controller-->
+        <scene sceneID="gRn-BW-twM">
+            <objects>
+                <viewController modalTransitionStyle="flipHorizontal" modalPresentationStyle="fullScreen" id="drl-vy-DRj" userLabel="Terms View Controller" customClass="navigatorViewController" customModule="Contalana_Prototipe" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Cnv-qm-DbR">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="mf4-so-GVJ"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="FPl-wS-ANl"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dC3-Hn-7eB" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1092.3664122137404" y="693.66197183098598"/>
+        </scene>
+        <!--Tab Bar Controller-->
+        <scene sceneID="crW-px-ly8">
+            <objects>
+                <tabBarController storyboardIdentifier="mainSceneViewController" automaticallyAdjustsScrollViewInsets="NO" id="mbh-Dm-bEr" customClass="tabBarController" customModule="Contalana_Prototipe" customModuleProvider="target" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationItem key="navigationItem" id="laM-nT-dRb"/>
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" barStyle="black" id="VTB-35-DUk">
+                        <rect key="frame" x="0.0" y="0.0" width="1000" height="1000"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="9hL-ea-aRi" kind="relationship" relationship="viewControllers" id="P0L-YJ-Z3R"/>
+                        <segue destination="dI9-nS-SNz" kind="relationship" relationship="viewControllers" id="3T7-m1-G6y"/>
+                        <segue destination="jkB-3f-19W" kind="relationship" relationship="viewControllers" id="eE5-ua-QXH"/>
+                        <segue destination="ftB-9h-anr" kind="relationship" relationship="viewControllers" id="MZp-zq-Yne"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="i3y-0p-ugd" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4425" y="-14"/>
+        </scene>
+        <!--Planeación-->
+        <scene sceneID="tG0-la-GLe">
+            <objects>
+                <viewController title="Planeación" id="ftB-9h-anr" customClass="planningViewController" customModule="Contalana_Prototipe" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="VF8-oI-O5z">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="kVc-gu-X57"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" tag="3" title="Planeación" id="efS-Us-92D"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="kef-va-ENa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="5721.3740458015263" y="1264.7887323943662"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="wqG-0B-pWi">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" modalPresentationStyle="fullScreen" id="dwg-OB-XMm" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationItem key="navigationItem" id="59n-fc-xtd"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="F4T-Ft-KAJ">
+                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="cve-Zj-0w9" kind="relationship" relationship="rootViewController" id="bJ8-Qe-BKE"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="8sg-0Y-n97" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="6875.5725190839694" y="-233.09859154929578"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="SQ2-KO-CHp">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" modalPresentationStyle="fullScreen" id="zNN-ib-lfO" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationItem key="navigationItem" id="p4h-2B-cTA"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="apF-To-i2J">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="drl-vy-DRj" kind="relationship" relationship="rootViewController" id="gfW-EG-AIh"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="HAz-Qg-dfL" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="165.64885496183206" y="693.66197183098598"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="ZrT-tV-JkI">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" modalPresentationStyle="fullScreen" id="cIq-DR-6rl" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationItem key="navigationItem" id="7he-5V-hB3"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="zRc-Dj-lSO">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="fna-Wd-2hw" kind="relationship" relationship="rootViewController" id="i69-gy-UHr"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dDH-tn-9ag" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="997.70992366412213" y="-858.45070422535218"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

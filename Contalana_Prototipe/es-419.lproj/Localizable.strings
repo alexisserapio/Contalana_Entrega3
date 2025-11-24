@@ -1,0 +1,73 @@
+/* 
+  Localizable.strings
+  Contalana_Prototipe
+
+  Created by UNAM on 22/08/25.
+  
+*/
+
+/*WELCOME INTERFACE*/
+"welcome.title" = "Bienvenido a Contalana";
+"welcome.subtitle" = "¡Logremos todas las metas y objetivos para tu negocio juntos!";
+"welcome.button" = "Hagámoslo";
+"welcome.terms" = "Al continuar, aceptas los Términos y Condiciones de Contalana y la Política de Privacidad.";
+"welcome.terms.label" = "Términos y Condiciones de Contalana";
+"welcome.terms.policy" = "Política de Privacidad";
+"welcome.signin" = "¿Ya tienes una cuenta?  Iniciar Sesión";
+"welcome.signin.label" = "Iniciar Sesión";
+
+/*BROWSER INTERFACE*/
+"browser.retry" = "No hay conexión a internet, Toca para reintentar";
+
+		
+/*INFORMATIVE INTERFACE*/
+"informative.button" = "Continuar";
+"infoPoster.title.one" = "Contalana ayuda con el manejo de mi negocio";
+"infoPoster.description.one" = "Con Contalana, lleva un mejor control de los productos de tu negocio de una manera rápida e intuitiva";
+"infoPoster.title.two" = "Contalana hace que la gestión financiera sea sencilla";
+"infoPoster.description.two" = "Supervisa fácilmente las ganancias y los gastos de tu negocio. Además obten proyecciones a futuro, todo en un solo lugar";
+"infoPoster.title.three" = "Contalana apoya el crecimiento de mi negocio ";
+"infoPoster.description.three" = "¡Trabajemos juntos para lograr sacar el máximo potencial de tu negocio!";
+
+/*BUSSINESS NAME INTERFACE*/
+"bName.title" = "¿Estás listo para llevar la gestión de tu negocio a otro nivel?";
+"bName.subtitle" = "¿Con que nombre te gustaría que nos refirieramos a tu negocio?";
+"bName.button" = "Este me agrada";
+"bName.TextField.hint" = "Abarrotes \"La esquinita\"";
+"bName.error.requiredLength" = "El nombre debe contener 5 caracteres o más";
+"bName.error.maxLength" = "El nombre no puede contener más de 26 caracteres";
+"bName.error.notValid" = "El nombre solo puede contener los siguientes caracteres especiales: : . _ $ & / \"";
+"bName.Alert.button" = "Aceptar";
+
+/*SIGN IN SCREEN*/
+"signIn.title.one" = "Bienvenido a Contalana," ;
+"signIn.title.two" = "Registrate para manejar tu negocio con un tap.";
+"signIn.subtitle" = "¡Queda mucho por explorar juntos!";
+
+/*FORM INTERFACE*/
+
+"form.title" = "¡Aquí empieza lo mejor para %@!";
+
+/*TAB BAR*/
+
+"item.one" = "Inicio";
+"item.two" = "Invantario";
+"item.three" = "Gestión";
+"item.four" = "Planeación";
+
+/*MAIN SCREEN*/
+"mainScene.welcome" = "Bienvenido %@";
+
+/*INVENTORY SCREEN*/
+"inventoryScene.welcome" = "Inventario de %@";
+"inventoryScene.noProducts" = "No hay productos en el inventario";
+"inventoryScene.addProductButton" = "Añadir Producto";
+"inventoryScene.addedProduct" = "Producto Añadido Satisfactioriamente!";
+"inventoryScene.text" = "Productos en Inventario: true";
+
+/*MANAGEMENT SCREEN*/
+"managementScene.welcome" = "Gestión de %@";
+
+/*PLANNING SCREEN*/
+"planningScene.welcome" = "Planeación de %@";
+
